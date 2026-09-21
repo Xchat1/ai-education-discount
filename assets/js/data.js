@@ -1,6 +1,6 @@
 /* ============================================================
  *  AI 学生折扣数据层
- *  更新时间：2026-09-09
+ *  更新时间：2026-09-21
  *  字段说明：
  *  status : hot 强烈建议 | conditional 有条件/地区限制 | discount 学生折扣
  *           free 免费教育版(AI 权益有限) | none 无稳定学生计划
@@ -9,8 +9,8 @@
  * ============================================================ */
 
 const SITE_META = {
-  updatedAt: '2026-09-09',
-  totalValue: 1488,
+  updatedAt: '2026-09-21',
+  totalValue: 2494,
   hotDeadline: { label: 'ChatGPT Plus 学生优惠', date: '2026-10-31' },
   geminiDeadline: { label: 'Google AI Pro 学生领取', date: '2026-12-31' }
 };
@@ -900,6 +900,34 @@ const DEALS = [
     url: 'https://volcengine.com/product/ark'
   },
   {
+    id: 'aliyun-edu',
+    name: '阿里云「云工开物」高校计划',
+    vendor: 'Alibaba Cloud',
+    letter: '云',
+    brand: ['#ff6a00', '#ff8a00'],
+    category: 'cloud',
+    tier: 'S',
+    status: 'hot',
+    cnNative: true,
+    value: '¥300/年',
+    valueNum: 42,
+    duration: '每年可领 1 次（至毕业）',
+    deadline: '',
+    cn: 'ok',
+    difficulty: 1,
+    tags: ['¥300/年', '免信用卡', '学信网秒验', '百炼大模型/PAI'],
+    summary: '中国高校在校生通过学信网认证即可每年领 ¥300 无门槛券，可抵扣 ECS 云服务器、PAI 算力或百炼平台大模型 Token。',
+    highlights: [
+      '每年 ¥300 无门槛通用优惠券，国内专科、本科、硕博均可申领',
+      '支持抵扣阿里云百炼大模型 Token 消耗与 PAI 交互式建模算力',
+      '支付宝调起学信网快速认证，秒级通过，免外币信用卡',
+      '高校科研团队还可申请额外大额专项算力支持'
+    ],
+    notes: '长期计划，高校在校期间每年均可重领一次。认证入口为阿里云高校计划官网（university.aliyun.com），优惠券发放至阿里云账号。',
+    need: { edu: true, sheerid: false, card: false, vpn: false },
+    url: 'https://university.aliyun.com/'
+  },
+  {
     id: 'tingwu',
     name: '阿里通义听悟学生认证',
     vendor: '阿里巴巴',
@@ -979,60 +1007,6 @@ const DEALS = [
     notes: '学生权益可能随活动调整，以官方学生页为准。考虑到 Cursor 学生计划 2026 年 6 月曾有终止报道，Windsurf 值得作为备选。',
     need: { edu: true, sheerid: true, card: true, vpn: true },
     url: 'https://windsurf.com/'
-  },
-  {
-    id: 'comate',
-    name: '百度文心快码 Comate 限免',
-    vendor: '百度',
-    letter: 'Co',
-    brand: ['#2932e1', '#4e6ef2'],
-    category: 'coding',
-    tier: 'B',
-    status: 'conditional',
-    cnNative: true,
-    value: '不限 Token',
-    valueNum: 30,
-    duration: '限时活动',
-    deadline: '2026-09-24',
-    cn: 'ok',
-    difficulty: 1,
-    tags: ['临期 9/24', '不限 Token', '多模型'],
-    summary: 'Comate 客户端切到测试版可不限 Token 使用 9 款模型，写代码时可多模型对比；限时活动 9 月 24 日截止。',
-    highlights: [
-      '测试版不限 Token',
-      '9 款模型可切换对比',
-      '中国大陆直接可用'
-    ],
-    notes: '临期活动，2026-09-24 截止，且限免政策可能提前调整，看到就先用。',
-    need: { edu: false, sheerid: false, card: false, vpn: false },
-    url: 'https://comate.baidu.com/'
-  },
-  {
-    id: 'wenxiaoyan',
-    name: '文小言（文心 4.0）9 月免费',
-    vendor: '百度',
-    letter: '文',
-    brand: ['#2932e1', '#7b8cff'],
-    category: 'ai',
-    tier: 'B',
-    status: 'conditional',
-    cnNative: true,
-    value: '9 月全月免费',
-    valueNum: 20,
-    duration: '限时活动',
-    deadline: '2026-09-30',
-    cn: 'ok',
-    difficulty: 1,
-    tags: ['临期 9/30', '文心 4.0', '大陆可用'],
-    summary: '文小言 9 月全月免费开放文心 4.0 全系列，老用户同样可用，9 月 30 日截止。',
-    highlights: [
-      '9 月全月免费使用文心 4.0 全系列',
-      '老用户同样适用',
-      '中国大陆直接可用'
-    ],
-    notes: '临期活动，2026-09-30 截止。',
-    need: { edu: false, sheerid: false, card: false, vpn: false },
-    url: 'https://xiaoyan.baidu.com/'
   },
   {
     id: 'undermind',
@@ -1160,7 +1134,7 @@ const ROADMAPS = [
     title: '🇨🇳 中国大陆专线',
     desc: '不用海外网络、不用 SheerID，校园邮箱或学生认证即可',
     color: '#ff6b81',
-    steps: ['豆包 3 个月免费', '火山方舟 1 亿 Tokens', '千问教育优惠', '通义听悟 1 年 Pro', 'Dify 教育版']
+    steps: ['阿里云云工开物 ¥300 算力', '豆包 3 个月免费', '火山方舟 1 亿 Tokens', '千问教育优惠', '通义听悟 1 年 Pro', 'Dify 教育版']
   }
 
 ];
@@ -1185,11 +1159,11 @@ const WARNINGS = [
   },
   {
     title: '国内厂商从没发过通用兑换码',
-    body: '腾讯、阿里、百度、字节、智谱、月之暗面、MiniMax 等从未发放过通用的 CDKey / 官方兑换码。网上所谓「AI 新人激活码」「内部福利码」多为聚合站引流甚至钓鱼，凡是要你填手机号或先付小额费用的都别碰。官方权益都在 App / 控制台内自动到账。'
+    body: '腾讯、阿里、字节、智谱、月之暗面、MiniMax 等从未发放过通用的 CDKey / 官方兑换码。网上所谓「AI 新人激活码」「内部福利码」多为聚合站引流甚至钓鱼，凡是要你填手机号或先付小额费用的都别碰。官方权益都在 App / 控制台内自动到账。'
   },
   {
     title: '活动型权益窗口越来越短',
-    body: '2026 年 9 月这波国内福利（Comate 限免 9/24、文小言 9/30、腾讯 Hy 系列 9/10 前后）普遍是「额度更大、窗口更短」。看到临期标签就尽快用，不要等；同时也不要把限免当作长期生产依赖。'
+    body: '国内福利与短期活动普遍是「额度大、窗口短」。看到临期标签就尽快用，不要等；同时也不要把短期体验当作长期生产依赖。'
   },
   {
     title: 'GitHub 验证有效期 2 年',

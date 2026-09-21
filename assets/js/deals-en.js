@@ -436,6 +436,20 @@ const DEALS_EN = {
     ],
     notes: 'Verify with university email or student ID on the Volcengine platform.'
   },
+  'aliyun-edu': {
+    name: 'Alibaba Cloud "Yungong Kaiwu" Student Program',
+    duration: 'Annually Renewable Until Graduation',
+    value: '¥300/yr (~$42)',
+    tags: ['¥300/yr', 'No Credit Card', 'CHSI Fast Verify', 'Bailian LLM / PAI'],
+    summary: 'Chinese college students can get an annual ¥300 unconditional voucher after student verification, valid for ECS servers, PAI compute, or Bailian LLM Tokens.',
+    highlights: [
+      'Annual ¥300 unconditional voucher for undergrad & grad students in China',
+      'Applicable towards Alibaba Bailian LLM API tokens and PAI machine learning compute',
+      'Instant verification via Alipay and CHSI (学信网), no foreign credit card required',
+      'Faculty and research teams can also apply for dedicated large-scale computing grants'
+    ],
+    notes: 'Long-term program renewable every academic year until graduation. Redeem via official university portal (university.aliyun.com).'
+  },
   'tingwu': {
     name: 'Tongyi Tingwu Student Verification',
     duration: '1 Year Pro Edition',
@@ -474,32 +488,6 @@ const DEALS_EN = {
       'Special discounted tier for verified students (~$6.9/month)'
     ],
     notes: 'Apply on codeium.com/windsurf with educational verification.'
-  },
-  'comate': {
-    name: 'Baidu Comate AI Coding Free Promo',
-    duration: 'Limited-time Free',
-    value: '¥150',
-    tags: ['Code Assistant', '9 Models', 'China Direct'],
-    summary: 'Baidu AI coding assistant Comate offers a free test version with unlimited tokens supporting 9 model backends for multi-model comparison.',
-    highlights: [
-      'Unlimited tokens in the beta release channel',
-      'Side-by-side comparison across 9 distinct LLM models',
-      'Direct access in mainland China with popular IDE extensions'
-    ],
-    notes: 'Limited-time promotion. Confirm status inside the Comate IDE extension.'
-  },
-  'wenxiaoyan': {
-    name: 'Baidu Wenxiaoyan Free Ernie 4.0',
-    duration: 'Limited-time Free',
-    value: '¥20',
-    tags: ['Ernie 4.0', 'No Cost', 'China Direct'],
-    summary: 'Baidu consumer AI app Wenxiaoyan offers free access to the flagship Ernie 4.0 model series for all users.',
-    highlights: [
-      'Free access to Ernie 4.0 flagship models',
-      'Available for both new and existing registered users',
-      'Direct access within China on web and mobile'
-    ],
-    notes: 'Check the mobile app or web version for ongoing campaign promotions.'
   },
   'undermind': {
     name: 'undermind.ai Research Assistant',

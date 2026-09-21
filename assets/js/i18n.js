@@ -26,7 +26,7 @@ const I18N = {
 
     // Hero 区域
     'hero.pillLive': '全网检索核验于',
-    'hero.pillNew': '本次新增 12 条（AWS Kiro、豆包、千问、火山方舟等）',
+    'hero.pillNew': '最新核验：已收录 39 项精选 AI 学生福利，新增阿里云「云工开物」高校算力券',
     'hero.title1': '2026 全球',
     'hero.titleGrad': 'AI 学生福利',
     'hero.title2': '一次薅干净',
@@ -287,7 +287,7 @@ const I18N = {
 
     // Hero Section
     'hero.pillLive': 'Verified from official sources on',
-    'hero.pillNew': '12 new deals added (AWS Kiro, Doubao, Qwen, etc.)',
+    'hero.pillNew': 'Latest sync: 39 curated AI student perks, added Alibaba Cloud University AI grant',
     'hero.title1': '2026 Global',
     'hero.titleGrad': 'AI Student Deals',
     'hero.title2': 'The Ultimate Guide',
@@ -593,7 +593,7 @@ const WARNINGS_EN = [
   },
   {
     title: 'Domestic Vendors Never Issue Generic Redeem Codes',
-    body: 'Tencent, Alibaba, Baidu, ByteDance, Zhipu, and MiniMax never issue generic redeem codes or CDKeys. Beware of phishing scams requesting phone numbers or deposit fees. Legitimate benefits credit directly inside official apps/consoles.'
+    body: 'Tencent, Alibaba, ByteDance, Zhipu, and MiniMax never issue generic redeem codes or CDKeys. Beware of phishing scams requesting phone numbers or deposit fees. Legitimate benefits credit directly inside official apps/consoles.'
   },
   {
     title: 'Promotion Windows Are Getting Shorter',

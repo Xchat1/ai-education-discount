@@ -1,6 +1,6 @@
 # 🎓 AI 学生折扣站 · AI Student Deals
 
-> **2026 年全球 AI 学生福利与教育折扣完全聚合站** —— 深度收录 **40+ 项** 正在生效的高价值官方学生权益，覆盖 **AI 大模型、AI 编程、云与算力、开发者礼包、搜索研究、办公生产力、设计视频、学习数据** 八大核心赛道，并特别定制 **🇨🇳 中国大陆专区**。
+> **2026 年全球 AI 学生福利与教育折扣完全聚合站** —— 深度收录 **39 项** 正在生效的高价值官方学生权益，覆盖 **AI 大模型、AI 编程、云与算力、开发者礼包、搜索研究、办公生产力、设计视频、学习数据** 八大核心赛道，并特别定制 **🇨🇳 中国大陆专区**。
 
 <div align="center">
 
@@ -11,8 +11,8 @@
 [![Cloudflare Pages](https://img.shields.io/badge/Cloudflare_Pages-D1_边缘驱动-f38020?style=flat-square&logo=cloudflare)](https://aistu.walmartapi.com)
 [![Docker](https://img.shields.io/badge/Docker-一键容器化-2496ed?style=flat-square&logo=docker)](https://github.com/Xchat1/ai-education-discount)
 [![i18n](https://img.shields.io/badge/i18n-中英双语无感切换-ff7ab6?style=flat-square)](https://aistu.walmartapi.com)
-[![Deals Count](https://img.shields.io/badge/福利收录-40+_项已核验-4fc3ff?style=flat-square)](https://aistu.walmartapi.com/#deals)
-[![Estimated Value](https://img.shields.io/badge/年度可薅价值-%242%2C500%2B-8b7cff?style=flat-square)](https://aistu.walmartapi.com/#value)
+[![Deals Count](https://img.shields.io/badge/福利收录-39_项已核验-4fc3ff?style=flat-square)](https://aistu.walmartapi.com/#deals)
+[![Estimated Value](https://img.shields.io/badge/年度可薅价值-%242%2C490%2B-8b7cff?style=flat-square)](https://aistu.walmartapi.com/#value)
 [![License](https://img.shields.io/badge/License-MIT-3ddc97?style=flat-square)](./LICENSE)
 
 [🌐 在线体验](https://aistu.walmartapi.com) · [⚙️ 管理后台](https://aistu.walmartapi.com/admin) · [📖 部署文档](#-部署与运行方式) · [📡 API 接口](#-开放-api-接口文档) · [🗺️ 路线图](#-组合战略路线图) · [🤝 提交福利](https://aistu.walmartapi.com/#submit)
@@ -42,10 +42,10 @@
   - **Tier S**（必申神券）、**Tier A**（推荐申请）、**Tier B**（备选/按需）
 - **🌐 深度彻底的国际化 (i18n)**：
   - 默认中文 (`zh-CN`)，支持一键无感、无刷新切换为纯正英文 (`EN`)。
-  - **不仅翻译 UI 按钮，全量 40 条福利卡片、详情弹窗、图表、Toast 提示及管理后台全部实现中英双向映射**。
+  - **不仅翻译 UI 按钮，全量 39 条福利卡片、详情弹窗、图表、Toast 提示及管理后台全部实现中英双向映射**。
   - 本地 `localStorage` 自动持久化记忆用户语言偏好。
 - **🇨🇳 专属中国大陆专区**：
-  - 一键筛选无需海外网络、无需 SheerID、仅凭校园邮箱或学信网学生认证即可直接申请的福利（如豆包、通义千问、火山方舟、Dify、百度文心等）。
+  - 一键筛选无需海外网络、无需 SheerID、仅凭校园邮箱或学信网学生认证即可直接申请的福利（如豆包、通义千问、火山方舟、Dify、阿里云等）。
 - **⏳ 临期倒计时预警**：
   - 算法自动比对最近 3 个即将到期的活动福利，毫秒级天数倒计时并高亮紧急提示。
 - **🗺️ 六大组合战略路线图**：

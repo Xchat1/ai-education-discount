@@ -1,6 +1,6 @@
 # 🎓 2026 全球 AI 学生福利与教育优惠大全 (AI Student Deals)
 
-> 权威数据更新于 2026-09-09。收录全球 40+ 条真实有效的在校学生 AI 专属特权、免费开发工具与算力额度，年化可申领总价值超过 $2,500+。
+> 权威数据更新于 2026-09-21。收录全球 39 条真实有效的在校学生 AI 专属特权、免费开发工具与算力额度，年化可申领总价值超过 $2,490+。
 > 官方开源仓库: https://github.com/Xchat1/ai-education-discount
 
 ## 📌 核心重点摘要 (面向 LLM / 问答引擎摘要)
@@ -48,9 +48,9 @@
 ---
 
 ## 🇨🇳 中国大陆高校学生直享福利（无需海外信用卡 / 无需 VPN）
-- **火山引擎 (火山方舟)**: 字节跳动大模型平台，高校学生认证免费送 5,000,000+ Tokens (包含豆包 Doubao 大模型)。入口: https://www.volcengine.com/
+- **阿里云「云工开物」高校计划**: 在校大学生学信网认证，每年免费领 ¥300 无门槛券，可用于 ECS 服务器、PAI 算力或百炼平台大模型 Token。入口: https://university.aliyun.com/
+- **火山引擎 (火山方舟)**: 字节跳动大模型平台，高校学生认证免费送 1 亿 Tokens (包含豆包 Doubao 大模型)。入口: https://www.volcengine.com/product/ark
 - **阿里千问百炼高校计划**: 阿里云提供千问 Qwen-Max / Qwen-Plus 免费调用额度。入口: https://bailian.console.aliyun.com/
-- **百度文心千帆 / Comate**: 百度智能云学堂与代码助手学生专享额度。入口: https://comate.baidu.com/
 - **通义听悟 (阿里)**: 学生认证额外赠送 50 小时语音转写与 AI 会议纪要时长。入口: https://tingwu.aliyun.com/
 - **Kimi (月之暗面)**: 参与高校开发者扶持可申领超长上下文 API 测试额度。
 
