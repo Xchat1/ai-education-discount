@@ -4,7 +4,11 @@
 # 镜像体积仅 ~150MB，构建仅需数秒，无需编译工具链
 # ============================================================
 
-FROM node:22-alpine
+FROM node:22.23.4-alpine@sha256:fe4f6d74e20370acb04ad889077d14d0f64a9c8ea6a42bc60cddf1e844699914
+
+COPY scripts/security-ca.sh /usr/local/bin/security-ca.sh
+RUN apk add --no-cache 'ca-certificates>=20261020-r0' openssl \
+    && sh /usr/local/bin/security-ca.sh
 
 WORKDIR /app
 
